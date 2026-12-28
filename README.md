@@ -6,6 +6,10 @@ History can be exported to CSV or Excel.
 
 ![CI](../../actions/workflows/ci.yml/badge.svg)
 
+![Demo](docs/demo.gif)
+
+*Demo of the project running. Full-quality video: [docs/demo.mp4](docs/demo.mp4)*
+
 ## Demo (runs against a local fake store, no real site involved)
 
 ```bash
